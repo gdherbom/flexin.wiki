@@ -6,11 +6,6 @@ Objectifs :
 - recensement des équipements et matériels 
 - accès en mobilité (Android) 
 
+Ce projet est initié par un groupe d'étudiants du master informatique de l'université de Lille. 
 
-# Liens vers les réunions 
 
-- faire du développement web html5 qui est responsive 
-- formulaire 
-
-- appsi : 
-  - table plateforme qui contient : description, liste equipement 
