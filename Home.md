@@ -9,3 +9,8 @@ Objectifs :
 
 # Liens vers les réunions 
 
+- faire du développement web html5 qui est responsive 
+- formulaire 
+
+- appsi : 
+  - table plateforme qui contient : description, liste equipement 
